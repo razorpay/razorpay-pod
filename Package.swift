@@ -33,20 +33,20 @@ let package = Package(
 
         .binaryTarget(
             name: "Razorpay",
-            url: "https://github.com/razorpay/razorpay-pod/releases/download/1.5.8/Razorpay.xcframework.zip",
-            checksum: "4c22de51214f93927ee87dceb07e1c72ffa9fc3be9735eaeda22ab4e4788a4c1"
+            url: "https://github.com/razorpay/razorpay-pod/releases/download/1.5.10/Razorpay.xcframework.zip",
+            checksum: "1436e88d9e7338d0d3f3556335bf73dcbbbadcc005004e40308d443026cf3cc6"
         ),
 
         .binaryTarget(
             name: "RazorpayStandard",
-            url: "https://github.com/razorpay/razorpay-pod/releases/download/1.5.9/RazorpayStandard.xcframework.zip",
-            checksum: "cf5baa110763f3800c3739d470dcd6e4a083d625b524fe039d74ee5bcaeffbc3"
+            url: "https://github.com/razorpay/razorpay-pod/releases/download/1.5.10/RazorpayStandard.xcframework.zip",
+            checksum: "7562c81a0cfd5b511d2a6417e32b7a4eebd5641feb8ef9528daf16b2046e46cf"
         ),
 
         .binaryTarget(
             name: "RazorpayCore",
-            url: "https://github.com/razorpay/razorpay-pod/releases/download/1.5.8/RazorpayCore.xcframework.zip",
-            checksum: "e1011f0f2ffd411cc9f3db7832493fe1617f312412c8f6a42f937c42bd77c740"
+            url: "https://github.com/razorpay/razorpay-pod/releases/download/1.5.10/RazorpayCore.xcframework.zip",
+            checksum: "6d79217974846205741c49370f01db0591777d13ff77aa815f32a9ddc70212e4"
         ),
 
         .testTarget(
