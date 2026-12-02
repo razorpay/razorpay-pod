@@ -6,7 +6,7 @@
 	<dict>
 		<key>ios-arm64/RazorpayStandard.framework/Assets.car</key>
 		<data>
-		zVh9qtkWKcAXI6p/+qF+KXl1+sk=
+		KWx8ZDecKYRHaB4w/YkcJ9deMPc=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/Info.plist</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/MagicXNavController.nib</key>
 		<data>
-		yuYb6MBZumAG+Sav0qEaBcmHLmQ=
+		xvyvyPjT6F4YXrJXK7qFob7YvyM=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/OpinionatedAlertVC.nib</key>
 		<data>
@@ -22,7 +22,7 @@
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/QhR-ml-Zo4-view-36U-4g-R9b.nib</key>
 		<data>
-		u1GRVcFKKCTe6/LYlbwPWibHKm4=
+		hEvUtx+dl4By+oJfHYl8kVuKo3E=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/RBq-mH-fUs-view-vI7-59-shd.nib</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/RazorpayCheckoutVC.nib</key>
 		<data>
-		ENBWg/fxi+P7OShg+NGXd0X+mWQ=
+		OoeBw88S/xeW8Qa+xYC4arFiHwM=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/RazorpayMagicxVC.nib</key>
 		<data>
@@ -38,7 +38,7 @@
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/UINavigationController-ODs-ga-9IN.nib</key>
 		<data>
-		bGP6Gn0m2IGZrunJeitvjtfD6dM=
+		kDuMWTyiP5+m5Y/2rvXpYEMwdVs=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/ytB-xX-zk3-view-vP9-Lh-TPB.nib</key>
 		<data>
@@ -58,31 +58,27 @@
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Headers/RazorpayStandard-Swift.h</key>
 		<data>
-		IX0NVevZejKjkXqhZ/ClHKSMkJU=
+		ZskQTS4GC8tQxJ5iTms6+G0U2SQ=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Info.plist</key>
 		<data>
-		8v9zB1Ant44wdW2XGrhOQwIU5xA=
+		0HtNRMv93DU9mB/j5QHI6cpOt/c=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<data>
-		oXfp0DkuAJDEt/tS/5FfnB7f6uw=
-		</data>
-		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios.abi.json</key>
-		<data>
-		JjK5Bw0RNsPHuAJKdKD4sykgGfQ=
+		flMRL3G540RDX7nZLpMhv9eYYjE=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<data>
-		XkxJnRGBN7hqJXbSttFE5/vGxSo=
+		h4lmvzqR+2crX2Yu/EwWbKiX8NI=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<data>
-		Yh2b+B4MkCDDx18LukO9Fiu7HsY=
+		85e6/srrBnKe971VE34m3JJQs4o=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<data>
-		XkxJnRGBN7hqJXbSttFE5/vGxSo=
+		h4lmvzqR+2crX2Yu/EwWbKiX8NI=
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/module.modulemap</key>
 		<data>
@@ -94,23 +90,19 @@
 		</data>
 		<key>ios-arm64/RazorpayStandard.framework/RazorpayStandard</key>
 		<data>
-		nECCk1aEq6xAaVz//XOvIKrfpoE=
+		OyiLfocDgpuY6AwxneH3+tOIyu8=
 		</data>
 		<key>ios-arm64/dSYMs/RazorpayStandard.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		a1ezPHBHlGoREzIjWb9g7m7ZkEk=
+		0DohYtnV/Iurdpl2kYKDg6SOgkk=
 		</data>
 		<key>ios-arm64/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/DWARF/RazorpayStandard</key>
 		<data>
-		BvV+axB2YP4Ce+/kGE4sogsuLYI=
-		</data>
-		<key>ios-arm64/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/Relocations/aarch64/RazorpayStandard.yml</key>
-		<data>
-		hkIGBvDfG7ssbGs+Z1laepMVhNI=
+		04TlYEOwdWbeXwd54MW27p67zRA=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Assets.car</key>
 		<data>
-		zVh9qtkWKcAXI6p/+qF+KXl1+sk=
+		KWx8ZDecKYRHaB4w/YkcJ9deMPc=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/Info.plist</key>
 		<data>
@@ -118,7 +110,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/MagicXNavController.nib</key>
 		<data>
-		yuYb6MBZumAG+Sav0qEaBcmHLmQ=
+		xvyvyPjT6F4YXrJXK7qFob7YvyM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/OpinionatedAlertVC.nib</key>
 		<data>
@@ -126,7 +118,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/QhR-ml-Zo4-view-36U-4g-R9b.nib</key>
 		<data>
-		u1GRVcFKKCTe6/LYlbwPWibHKm4=
+		hEvUtx+dl4By+oJfHYl8kVuKo3E=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/RBq-mH-fUs-view-vI7-59-shd.nib</key>
 		<data>
@@ -134,7 +126,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/RazorpayCheckoutVC.nib</key>
 		<data>
-		ENBWg/fxi+P7OShg+NGXd0X+mWQ=
+		OoeBw88S/xeW8Qa+xYC4arFiHwM=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/RazorpayMagicxVC.nib</key>
 		<data>
@@ -142,7 +134,7 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/UINavigationController-ODs-ga-9IN.nib</key>
 		<data>
-		bGP6Gn0m2IGZrunJeitvjtfD6dM=
+		kDuMWTyiP5+m5Y/2rvXpYEMwdVs=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/ytB-xX-zk3-view-vP9-Lh-TPB.nib</key>
 		<data>
@@ -162,51 +154,43 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Headers/RazorpayStandard-Swift.h</key>
 		<data>
-		8jV4gqojnYGfCqgE/Bp33Jdu6jQ=
+		87tC8Y23t9Zn2N/SLbvkqCsauRk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Info.plist</key>
 		<data>
-		kWImXf9n4nFVTtz2OFIY/WCtcKo=
+		3gdu6PRKzQWZC6z/Q0Nol9pfirw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		AnzbsNis4d8D4JUI0egP0NeMHwk=
+		fGl6MuBDFEutrYSBXspqEB+utqg=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<data>
-		yf3kS8Pu67lyg8L7pGUUtU98P3I=
-		</data>
-		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
-		<data>
-		nfNKTyr5AoJ3nfr52355EAr6vCE=
+		TNc0zsE8XRoejDkCEd3BJ5nqtQo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		Z2xla6kHzUR+PJ9bS+76KjRBCsc=
+		eId3f8k4Jl5HWvvSLPXaHzVMSko=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		3Gy8zFf4s8uJEe2T+0TIbOJEA14=
+		5epCf7lJiPjtuva6gz9bqplPMTo=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		Z2xla6kHzUR+PJ9bS+76KjRBCsc=
-		</data>
-		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
-		<data>
-		nfNKTyr5AoJ3nfr52355EAr6vCE=
+		eId3f8k4Jl5HWvvSLPXaHzVMSko=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		6SbNrZvpxAWNSjp1yxWUUg93O/g=
+		Vl4eYwAPfwcDlrzzdnSNEMPdqOw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		JlbWtmWqkgA29BNCj32q735I17c=
+		jH5Kse28F9QYxyUWa4gvuNssQHI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		6SbNrZvpxAWNSjp1yxWUUg93O/g=
+		Vl4eYwAPfwcDlrzzdnSNEMPdqOw=
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/module.modulemap</key>
 		<data>
@@ -218,23 +202,15 @@
 		</data>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/RazorpayStandard</key>
 		<data>
-		9eoRSxI7sEaV2RZV6wMQMasDlQU=
+		pVDxftnM7dDPYyVDzp1jVmShsZI=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayStandard.framework.dSYM/Contents/Info.plist</key>
 		<data>
-		a1ezPHBHlGoREzIjWb9g7m7ZkEk=
+		0DohYtnV/Iurdpl2kYKDg6SOgkk=
 		</data>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/DWARF/RazorpayStandard</key>
 		<data>
-		fXhYI83QFw2EjPV3DNWNNBI2+0I=
-		</data>
-		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/Relocations/aarch64/RazorpayStandard.yml</key>
-		<data>
-		Q7uC5fGGcw5oSbUtRqqUVEk5yUU=
-		</data>
-		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/Relocations/x86_64/RazorpayStandard.yml</key>
-		<data>
-		1WZwg3/K4VHHu/Sluj6QWPSK0DM=
+		FST8F18LngpFQIno4hVub7UUugU=
 		</data>
 	</dict>
 	<key>files2</key>
@@ -243,11 +219,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			zVh9qtkWKcAXI6p/+qF+KXl1+sk=
+			KWx8ZDecKYRHaB4w/YkcJ9deMPc=
 			</data>
 			<key>hash2</key>
 			<data>
-			KZlDsIFkEVlVmQDEgJIgKF0W3aQby/gWLMqLnwHJz4c=
+			xnYG/gKmX99iM6L6WFCFTr7Th8+XuQ+DvdRFCSuUSic=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/Info.plist</key>
@@ -265,11 +241,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			yuYb6MBZumAG+Sav0qEaBcmHLmQ=
+			xvyvyPjT6F4YXrJXK7qFob7YvyM=
 			</data>
 			<key>hash2</key>
 			<data>
-			JjgmMeT2zi/Fn/dX/Tn9EpWaf/h/V97phbgzJf/s5tw=
+			6zGm+w5So7xJgItfWxIJecwQ8ruBXCISAI7TtAYnHic=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/OpinionatedAlertVC.nib</key>
@@ -287,11 +263,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			u1GRVcFKKCTe6/LYlbwPWibHKm4=
+			hEvUtx+dl4By+oJfHYl8kVuKo3E=
 			</data>
 			<key>hash2</key>
 			<data>
-			o1hGLzJ9glnF9lqEsP5EdKt+YdW/PdpPRFUAN40yJAI=
+			qc3bipa7VFeHA1XLSGuEvutZQL9ZwcctQvDSNYKdZlM=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/RBq-mH-fUs-view-vI7-59-shd.nib</key>
@@ -309,11 +285,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ENBWg/fxi+P7OShg+NGXd0X+mWQ=
+			OoeBw88S/xeW8Qa+xYC4arFiHwM=
 			</data>
 			<key>hash2</key>
 			<data>
-			0D+N+GRb1ZrUQlq4dTQIQfubTWQC44SvjHUHVlVbgeg=
+			qcRsDfEnDHPr8+uxL4/d0CpWiKDPB0XOAI3u1h9f8pg=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/RazorpayMagicxVC.nib</key>
@@ -331,11 +307,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			bGP6Gn0m2IGZrunJeitvjtfD6dM=
+			kDuMWTyiP5+m5Y/2rvXpYEMwdVs=
 			</data>
 			<key>hash2</key>
 			<data>
-			XAGglA3qk1jngwkCRgRerHHORm3W2aHuyxBFwuGUyik=
+			s3R82al5MOAqvj67TpMI3K+IMPX8wxieVL2WMUwPsjw=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Checkout.storyboardc/ytB-xX-zk3-view-vP9-Lh-TPB.nib</key>
@@ -386,77 +362,66 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			IX0NVevZejKjkXqhZ/ClHKSMkJU=
+			ZskQTS4GC8tQxJ5iTms6+G0U2SQ=
 			</data>
 			<key>hash2</key>
 			<data>
-			vOfHEd54sztLzgQmg8VuWxlQn0LaGlVOni91w1+0Nho=
+			VdujNG7M8nKWQi6pRc6bXcj6CM6/u/ys6IFMT2XNO7w=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Info.plist</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			8v9zB1Ant44wdW2XGrhOQwIU5xA=
+			0HtNRMv93DU9mB/j5QHI6cpOt/c=
 			</data>
 			<key>hash2</key>
 			<data>
-			nXFHqkQh+6D58YkLkW+G1Hci6uC7ZVPcj52JnNgkBvM=
+			Ck5M11JdqXyKXXQI6MzwXBIF0T+XmEEqbd/mB0V/sig=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/Project/arm64-apple-ios.swiftsourceinfo</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			oXfp0DkuAJDEt/tS/5FfnB7f6uw=
+			flMRL3G540RDX7nZLpMhv9eYYjE=
 			</data>
 			<key>hash2</key>
 			<data>
-			8iXQz2HfZRIo+ZGtbzpVQ6zOGNuIbq6RTg+Qnerw5Ak=
-			</data>
-		</dict>
-		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios.abi.json</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			JjK5Bw0RNsPHuAJKdKD4sykgGfQ=
-			</data>
-			<key>hash2</key>
-			<data>
-			e/fJyfnkNSZMeSTIDYGDpRQYm6xDCaTkHV6n3LAUJl8=
+			uygNtxaa2xUXdDuJP2OD0vPnuhm2PRh5BXzrlxP7ZAM=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			XkxJnRGBN7hqJXbSttFE5/vGxSo=
+			h4lmvzqR+2crX2Yu/EwWbKiX8NI=
 			</data>
 			<key>hash2</key>
 			<data>
-			RF0vhVa0egRMjzKsca60Ve14xbpfp68GmrHWCLOqEJ0=
+			yKg+08Q7eAosZz9DL88iZIBHrrSIXk5/xPxSkszOP/U=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Yh2b+B4MkCDDx18LukO9Fiu7HsY=
+			85e6/srrBnKe971VE34m3JJQs4o=
 			</data>
 			<key>hash2</key>
 			<data>
-			TLdFYr0Z37N6xeiBsV9sFRD8CxN3Y0kNHz6DZluztws=
+			m8PsY7z5MTC8oD7tEE/f7PS6oE4+p3Sb3T00DGMYPMI=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			XkxJnRGBN7hqJXbSttFE5/vGxSo=
+			h4lmvzqR+2crX2Yu/EwWbKiX8NI=
 			</data>
 			<key>hash2</key>
 			<data>
-			RF0vhVa0egRMjzKsca60Ve14xbpfp68GmrHWCLOqEJ0=
+			yKg+08Q7eAosZz9DL88iZIBHrrSIXk5/xPxSkszOP/U=
 			</data>
 		</dict>
 		<key>ios-arm64/RazorpayStandard.framework/Modules/module.modulemap</key>
@@ -485,55 +450,44 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			nECCk1aEq6xAaVz//XOvIKrfpoE=
+			OyiLfocDgpuY6AwxneH3+tOIyu8=
 			</data>
 			<key>hash2</key>
 			<data>
-			/BAfAN7hz3ZefqkE9umMW78UOm75AiRy8KIg63he13c=
+			F0SB0txEARHz9OrOQeZi/UYrBSvYrwl9+PQ8O7GO3dE=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/RazorpayStandard.framework.dSYM/Contents/Info.plist</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			a1ezPHBHlGoREzIjWb9g7m7ZkEk=
+			0DohYtnV/Iurdpl2kYKDg6SOgkk=
 			</data>
 			<key>hash2</key>
 			<data>
-			CUtQIIPl9Q8LpUx6Ejzloi2wa+5mbHTlJlPykEcKnr4=
+			KNuFHUMG9Mq2bfIb4w9yI7Lbss/N6U1Iqpj22e7D2t4=
 			</data>
 		</dict>
 		<key>ios-arm64/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/DWARF/RazorpayStandard</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			BvV+axB2YP4Ce+/kGE4sogsuLYI=
+			04TlYEOwdWbeXwd54MW27p67zRA=
 			</data>
 			<key>hash2</key>
 			<data>
-			WOrkDA9BA863FZUo5yLXeYCQL747jfJwBBP7YdfQd9c=
-			</data>
-		</dict>
-		<key>ios-arm64/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/Relocations/aarch64/RazorpayStandard.yml</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			hkIGBvDfG7ssbGs+Z1laepMVhNI=
-			</data>
-			<key>hash2</key>
-			<data>
-			yK+2PTvwvKOJXMMGfcPRRKCDTvwlB9ob9bemmmNbRDk=
+			gTzV6vmhVHNTGgWirLeTpfax/KLYBuXDrvKHOI7MA/w=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Assets.car</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			zVh9qtkWKcAXI6p/+qF+KXl1+sk=
+			KWx8ZDecKYRHaB4w/YkcJ9deMPc=
 			</data>
 			<key>hash2</key>
 			<data>
-			KZlDsIFkEVlVmQDEgJIgKF0W3aQby/gWLMqLnwHJz4c=
+			xnYG/gKmX99iM6L6WFCFTr7Th8+XuQ+DvdRFCSuUSic=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/Info.plist</key>
@@ -551,11 +505,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			yuYb6MBZumAG+Sav0qEaBcmHLmQ=
+			xvyvyPjT6F4YXrJXK7qFob7YvyM=
 			</data>
 			<key>hash2</key>
 			<data>
-			JjgmMeT2zi/Fn/dX/Tn9EpWaf/h/V97phbgzJf/s5tw=
+			6zGm+w5So7xJgItfWxIJecwQ8ruBXCISAI7TtAYnHic=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/OpinionatedAlertVC.nib</key>
@@ -573,11 +527,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			u1GRVcFKKCTe6/LYlbwPWibHKm4=
+			hEvUtx+dl4By+oJfHYl8kVuKo3E=
 			</data>
 			<key>hash2</key>
 			<data>
-			o1hGLzJ9glnF9lqEsP5EdKt+YdW/PdpPRFUAN40yJAI=
+			qc3bipa7VFeHA1XLSGuEvutZQL9ZwcctQvDSNYKdZlM=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/RBq-mH-fUs-view-vI7-59-shd.nib</key>
@@ -595,11 +549,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			ENBWg/fxi+P7OShg+NGXd0X+mWQ=
+			OoeBw88S/xeW8Qa+xYC4arFiHwM=
 			</data>
 			<key>hash2</key>
 			<data>
-			0D+N+GRb1ZrUQlq4dTQIQfubTWQC44SvjHUHVlVbgeg=
+			qcRsDfEnDHPr8+uxL4/d0CpWiKDPB0XOAI3u1h9f8pg=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/RazorpayMagicxVC.nib</key>
@@ -617,11 +571,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			bGP6Gn0m2IGZrunJeitvjtfD6dM=
+			kDuMWTyiP5+m5Y/2rvXpYEMwdVs=
 			</data>
 			<key>hash2</key>
 			<data>
-			XAGglA3qk1jngwkCRgRerHHORm3W2aHuyxBFwuGUyik=
+			s3R82al5MOAqvj67TpMI3K+IMPX8wxieVL2WMUwPsjw=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Checkout.storyboardc/ytB-xX-zk3-view-vP9-Lh-TPB.nib</key>
@@ -672,132 +626,110 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			8jV4gqojnYGfCqgE/Bp33Jdu6jQ=
+			87tC8Y23t9Zn2N/SLbvkqCsauRk=
 			</data>
 			<key>hash2</key>
 			<data>
-			wxa9RtpPjh1i/iY9MZ11vOIvj0ixhBezsekrLcBIdTA=
+			DUC890MoP5+iOyJPktwTA+1+P0hqofw3fSKmuiJ1J4w=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Info.plist</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			kWImXf9n4nFVTtz2OFIY/WCtcKo=
+			3gdu6PRKzQWZC6z/Q0Nol9pfirw=
 			</data>
 			<key>hash2</key>
 			<data>
-			j6pWxuX2EP3Mwx7IFPaPRh+hCDciFgrBefPY1ZIz0ws=
+			h+xuu15KYra7twk+2qZSI2RauLHuMr4IDnvmdLp52VQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			AnzbsNis4d8D4JUI0egP0NeMHwk=
+			fGl6MuBDFEutrYSBXspqEB+utqg=
 			</data>
 			<key>hash2</key>
 			<data>
-			ad5bVCFM3Mm/0YTPdEIJaSDRVQJg6b0YMYilCZ+7f1Q=
+			E0zRol1nxp6SXnX1NkpEfvKiGTNM4SxN2S3vbTIyjss=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/Project/x86_64-apple-ios-simulator.swiftsourceinfo</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			yf3kS8Pu67lyg8L7pGUUtU98P3I=
+			TNc0zsE8XRoejDkCEd3BJ5nqtQo=
 			</data>
 			<key>hash2</key>
 			<data>
-			TzM7875MjNtLA9GzYg+B9MrU900wnWRrOYV4SvltTeI=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			nfNKTyr5AoJ3nfr52355EAr6vCE=
-			</data>
-			<key>hash2</key>
-			<data>
-			+3qOvYq/F6qVcFhvFXPTJbsn94Q7EB6YYoIzLYeaOD0=
+			XtHVNyqMS1EpbmoFXsTiR3AyUd5iG1EVRJREves5A7s=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Z2xla6kHzUR+PJ9bS+76KjRBCsc=
+			eId3f8k4Jl5HWvvSLPXaHzVMSko=
 			</data>
 			<key>hash2</key>
 			<data>
-			/6pdUr4WAOWf1rLxb15to48Rwpxj9ABJ0En045To0jc=
+			HQ8NYyXru2Ei6BOLeRiUNSpYcJYhQD1Vd4kBH6l5PaQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			3Gy8zFf4s8uJEe2T+0TIbOJEA14=
+			5epCf7lJiPjtuva6gz9bqplPMTo=
 			</data>
 			<key>hash2</key>
 			<data>
-			ltz2r6rdzlfq6HZM6bhmgRHw4ZK/1hLlrVbKIDgEcnU=
+			ujNhQ18v2OpUq9DHnHHGpnHDBukIYSD13LoiY0tl9jQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			Z2xla6kHzUR+PJ9bS+76KjRBCsc=
+			eId3f8k4Jl5HWvvSLPXaHzVMSko=
 			</data>
 			<key>hash2</key>
 			<data>
-			/6pdUr4WAOWf1rLxb15to48Rwpxj9ABJ0En045To0jc=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			nfNKTyr5AoJ3nfr52355EAr6vCE=
-			</data>
-			<key>hash2</key>
-			<data>
-			+3qOvYq/F6qVcFhvFXPTJbsn94Q7EB6YYoIzLYeaOD0=
+			HQ8NYyXru2Ei6BOLeRiUNSpYcJYhQD1Vd4kBH6l5PaQ=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6SbNrZvpxAWNSjp1yxWUUg93O/g=
+			Vl4eYwAPfwcDlrzzdnSNEMPdqOw=
 			</data>
 			<key>hash2</key>
 			<data>
-			mT3qYFKsKKu8BAOns5VDBCM9jIuceubEw7h4JKaYyLw=
+			paVcxbhCkTSfGd/6XFeo1U0E4RY4OIxdaDxpwGsOQb8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			JlbWtmWqkgA29BNCj32q735I17c=
+			jH5Kse28F9QYxyUWa4gvuNssQHI=
 			</data>
 			<key>hash2</key>
 			<data>
-			du8zVQhD/IOELc08q7e50JcELSO2jqYfh+oHM2S8b/o=
+			BSeuZLBEqKHQu7sXeyE/jClRB2z9Xz+LA9XiyO3uBZk=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/RazorpayStandard.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			6SbNrZvpxAWNSjp1yxWUUg93O/g=
+			Vl4eYwAPfwcDlrzzdnSNEMPdqOw=
 			</data>
 			<key>hash2</key>
 			<data>
-			mT3qYFKsKKu8BAOns5VDBCM9jIuceubEw7h4JKaYyLw=
+			paVcxbhCkTSfGd/6XFeo1U0E4RY4OIxdaDxpwGsOQb8=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/RazorpayStandard.framework/Modules/module.modulemap</key>
@@ -826,55 +758,33 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			9eoRSxI7sEaV2RZV6wMQMasDlQU=
+			pVDxftnM7dDPYyVDzp1jVmShsZI=
 			</data>
 			<key>hash2</key>
 			<data>
-			zfp4FAz5wkqWyzEnLsxL7jxZqkLHfRlJqrkoqlQCpnE=
+			tbYGY1dz7J2unV/GrlicwOx162Ctl7w9jOLuTNdJBEU=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayStandard.framework.dSYM/Contents/Info.plist</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			a1ezPHBHlGoREzIjWb9g7m7ZkEk=
+			0DohYtnV/Iurdpl2kYKDg6SOgkk=
 			</data>
 			<key>hash2</key>
 			<data>
-			CUtQIIPl9Q8LpUx6Ejzloi2wa+5mbHTlJlPykEcKnr4=
+			KNuFHUMG9Mq2bfIb4w9yI7Lbss/N6U1Iqpj22e7D2t4=
 			</data>
 		</dict>
 		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/DWARF/RazorpayStandard</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			fXhYI83QFw2EjPV3DNWNNBI2+0I=
+			FST8F18LngpFQIno4hVub7UUugU=
 			</data>
 			<key>hash2</key>
 			<data>
-			zpK6qdDsib4CeR0SLASsfqmN9VwTBAzE5kHhPq5vH/0=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/Relocations/aarch64/RazorpayStandard.yml</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			Q7uC5fGGcw5oSbUtRqqUVEk5yUU=
-			</data>
-			<key>hash2</key>
-			<data>
-			Pyh6UdiqugnF93TdFRpzYwmtOcBq+JlWrAWmQwVyziA=
-			</data>
-		</dict>
-		<key>ios-arm64_x86_64-simulator/dSYMs/RazorpayStandard.framework.dSYM/Contents/Resources/Relocations/x86_64/RazorpayStandard.yml</key>
-		<dict>
-			<key>hash</key>
-			<data>
-			1WZwg3/K4VHHu/Sluj6QWPSK0DM=
-			</data>
-			<key>hash2</key>
-			<data>
-			8Vj1SHob4Q6GTGlR9n/Br0SJJjSEct5FsJtDBqAZz/M=
+			4JhNMmFREi8vYvmN8Kkt3IzEe7t0Xv5BGdvpCVhLXws=
 			</data>
 		</dict>
 	</dict>
